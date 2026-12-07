@@ -12,6 +12,9 @@
     <meta property="og:url" content="https://lawrencode.github.io/wdd231/final/contact.html" />
     <title>Contact Paradise Samoa</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/large.css" />
     <script type="module" src="scripts/app.js"></script>
@@ -19,7 +22,7 @@
   <body data-page="contact">
     <header class="site-header">
       <a href="index.html" class="brand" aria-label="Paradise Samoa home">
-        <img src="images/paradiselogo.jpg" alt="Paradise Samoa logo" class="brand-logo" />
+        <img src="images/paradiselogo.jpg" alt="" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">Paradise</span>
           <span class="brand-tag">Samoa</span>
@@ -39,7 +42,7 @@
         <h1>Tell us what kind of island escape you want.</h1>
       </section>
       <section class="contact-layout" aria-labelledby="contact-form-heading">
-        <h2 id="contact-form-heading" class="visually-hidden">Travel inquiry form</h2>
+        <h2 id="contact-form-heading" class="sr-only">Travel inquiry form</h2>
         <form class="contact-form" action="thanks.html" method="get">
           <label>Full name<input type="text" name="name" placeholder="Your name" required /></label>
           <label>Email address<input type="email" name="email" placeholder="you@example.com" required /></label>
